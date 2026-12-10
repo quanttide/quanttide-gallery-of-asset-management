@@ -38,7 +38,7 @@
 |:----|:----|:----|
 | Report 报告 | `quanttide-report-of-{领域英文名}` | quanttide-report-of-software-engineering |
 | Library 图书馆 | `quanttide-library-of-{领域英文名}` | quanttide-library-of-meta-engineering |
-| History 历史 | `quanttide-history-of-{领域英文名}` | quanttide-history-of-devops |
+| History 历史 | `quanttide-history-of-{领域英文名}` | quanttide-history-of-devops-engineering |
 | Journal 日志 | `quanttide-journal-of-{领域英文名}` | quanttide-journal-of-crowd-sourcing |
 | Profile 档案 | `quanttide-profile-of-{领域英文名}` | quanttide-profile-of-course-development |
 | Brochure 宣传册 | `quanttide-brochure-of-{领域英文名}` | quanttide-brochure-of-course-development |
