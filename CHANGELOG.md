@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 ### Added
+- 新增 AGENTS.md：写作纪律——宁可空着，也不变造
 - 新增 catalog/root-second-brain.md：根第二大脑——根仓四轴结构，defaults/ 与 domains/ 的两级关系、设计意图与流水线约定
 - 新增 catalog/domain-second-brain.md：领域第二大脑——领域仓的目录骨架、流动规则与已建成的领域清单，自 quanttide-gallery-of-knowledge-work 的 workspaces/ 迁入，首段改为资产目录口径
 - 新增 pipelines/ 十二件管道案例：需求、意图、规格、实现四节，规格附同名 `.yaml` 作形式化表达，自 quanttide-gallery-of-knowledge-work 迁入
