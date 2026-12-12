@@ -11,6 +11,11 @@
 - 新增 category/platform.md：量潮平台资产类别——Git 仓库与 S3 存储桶的类别、命名与上架规则，自章程仓 contract/ 降级迁入
 
 ### Changed
+- README.md：首段补案例库职责——只记结构与做法，不记事实；日志类资产的流程改为六步
+- index.md：退为入口页，条目只留链接，描述只活 README
+- catalog/root-second-brain.md：删去两处数量与两处成员清单、删「目录」节（与四轴表重复），补 `.quanttide/` 一句
+- catalog/domain-second-brain.md：删「目录」节的领域清单与两处「登记到目录」要求，删跟仓外链，「一一对应」改为位置声明
+- category/context.md、category/insight.md：验收不再互测对方仓，去掉指向已删除的 journal 分流步骤
 - category/journal.md：删去与 context 的分工一节，新增结构一节（`data/journal/` 目录树与单篇布局），流程改为捕获、分类、摘要、分层、书面化、清空六步，验收四条改为断言式
 - catalog/root-second-brain.md：行文重排——概述、四轴、入口与分流、设计意图、约定与验收、目录
 - README.md、index.md：目录节补根第二大脑

@@ -1,5 +1,7 @@
 # 量潮数字资产案例
 
+案例库只记结构与做法，不记事实：数量、清单、现状快照一律不写，事实的正本在它自己的仓里。
+
 ## 组织形态
 
 - [量潮第二大脑资产类别](./category/second-brain.md)：双轴组织与 20 类标准资产的仓库命名、组织结构。
@@ -8,7 +10,7 @@
 ## 记忆类型
 
 - [语境类资产](./category/context.md)：驱动层，无时态，只留当前生效的版本。
-- [日志类资产](./category/journal.md)：按时间线索传递状态，捕获、整理、分流、清空。
+- [日志类资产](./category/journal.md)：按时间线索传递状态，捕获、分类、摘要、分层、书面化、清空。
 - [档案类资产](./category/profile.md)：沉淀层，转入、组织、转出。
 - [宣传册类资产](./category/brochure.md)：对外介绍层，转入、组织、修订。
 - [意图类资产](./category/intention.md)：方向层，转入、组织、归档。
@@ -25,4 +27,4 @@
 ## 目录
 
 - [根第二大脑](./catalog/root-second-brain.md)：根仓四轴结构，defaults/ 与 domains/ 的两级关系与设计意图。
-- [领域第二大脑](./catalog/domain-second-brain.md)：领域仓的目录骨架、流动规则与已建成的领域清单。
+- [领域第二大脑](./catalog/domain-second-brain.md)：领域仓的目录骨架与流动规则。

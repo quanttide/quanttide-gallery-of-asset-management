@@ -6,12 +6,14 @@
 
 | 轴 | 目录 | 回答的问题 | 承载 |
 |:---|:-----|:-----------|:-----|
-| 范畴轴 | `categories/` | 我如何运行 | 标准范畴的聚合容器，12 个 |
-| 领域轴 | `domains/` | 我关心什么 | 51 个领域仓库，各为领域第二大脑 |
-| 主体轴 | `defaults/` | 我是谁 | 公司、实训基地、联盟、创始人 |
-| 适配轴 | `adapters/` | 我如何被接通 | 飞书、GitHub、Hermes、Pi |
+| 范畴轴 | `categories/` | 我如何运行 | 标准范畴的聚合容器 |
+| 领域轴 | `domains/` | 我关心什么 | 领域第二大脑，各领域一仓 |
+| 主体轴 | `defaults/` | 我是谁 | 组织主体档案，各主体一仓 |
+| 适配轴 | `adapters/` | 我如何被接通 | 领域到应用的转换层 |
 
 四轴正交：换掉其中一轴，其余三轴不动。升级平台不用改教程，新增领域不用改服务，接入新主体不用改结构。
+
+`.quanttide/` 存元数据与契约，不在四轴之内。
 
 ## 入口与分流
 
@@ -43,17 +45,3 @@
 - 四轴目录齐备，与[产物类别](../category/second-brain.md)对得上。
 - `defaults/` 下每个主体各成独立仓库，未接入的主体不预留空目录——目录即语义。
 - 根仓只追踪引用，不在根仓直接改子仓库文件。
-
-## 目录
-
-```text
-quanttide/
-├── categories/   范畴轴：标准范畴聚合容器（12 个）
-├── domains/      领域轴：51 个领域仓库
-├── defaults/     主体轴：quanttide-tech、academy、alliance、founder
-├── adapters/     适配轴：quanttide-feishu、github、hermes、pi
-└── .quanttide/   元数据与契约
-```
-
-- 主体：公司 `quanttide-tech`、实训基地 `quanttide-academy`、联盟 `quanttide-alliance`、创始人 `quanttide-founder`
-- 领域：51 个，完整清单见根仓 `domains/README.md`
