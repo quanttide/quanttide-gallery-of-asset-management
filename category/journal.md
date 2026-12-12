@@ -6,17 +6,7 @@
 
 ### 结构
 
-日志落 `data/journal/` 子模块仓，仓名 `quanttide-journal-of-{领域英文名}`；范畴轴上的聚合载体是 `quanttide-journal`，按 `default/`（法人主体）与 `domains/`（领域）挂对应子仓。
-
-```
-data/journal/
-├── default/          不属任何资产的日志
-│   └── <日期>.md
-└── <资产>/           该资产相关的日志
-    └── <日期>.md
-```
-
-`<日期>.md`：
+一天一文件，文件名 `<日期>.md`，单篇按判断分段，标题即结论：
 
 ```
 ## 一句结论

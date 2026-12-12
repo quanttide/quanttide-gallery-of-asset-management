@@ -11,7 +11,7 @@
 - 新增 category/platform.md：量潮平台资产类别——Git 仓库与 S3 存储桶的类别、命名与上架规则，自章程仓 contract/ 降级迁入
 
 ### Changed
-- category/ 十篇统一为 目标/结构/流程/验收 四节，新增结构节八篇：落点、子仓名与篇目形态
+- category/ 十篇统一为 目标/结构/流程/验收 四节，新增结构节八篇：只记篇目形态，仓库落点与仓名归 catalog/
 - category/profile.md、brochure.md、insight.md、intention.md：流程中的「组织」步收入结构节，流程收为转入、转出两步
 - category/roadmap.md：阶段三要素由流程·组织移入结构，转入只留转变轴的拆出与洞察的约束作用
 - category/specification.md：「## 验收标准」改为「## 验收」
